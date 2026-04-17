@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimal Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background Objects -->
+    <div class="animated-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="moving-line line-1"></div>
+        <div class="moving-line line-2"></div>
+    </div>
+
+    <nav class="nav">
+        <div class="nav-inner">
+            <a class="logo" href="#hero">Akanni Ismail</a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 7h16M4 12h16M4 17h16" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="section section-fade">
+            <div class="hero-intro">
+                <p class="hero-pretitle">Graphic design. Brand Designer. Product Designer.</p>
+                <h4 class="hero-title">A brand designer delivering sleek, high end visuals with a sophisticated touch.</h4>
+                <p class="hero-copy">Creating brand identities that look exceptional and connect seamlessly with clients and their target audience is what I love doing. With my design expertise, your brand is set to scale beyond limits</p>
+                <div class="hero-actions">
+                    <a class="button" href="#projects">View projects</a>
+                    <a class="button-secondary" href="#contact">Email me </a>
+                </div>
+            </div>
+        </section>
+        
+
+        <section id="about" class="section section-fade">
+            <h2 class="section-title">About</h2>
+            <p class="section-subtitle">I’m Ismail, a Brand & Digital Designer with a background in Computer Science, blending technical precision with modern visual design. I create strong brand identities, engaging social media content, and digital assets that help businesses communicate clearly and stand out. My focus is on clean, intentional design that builds recognition, consistency, and real audience connection.</p>
+
+            <div class="about-grid">
+                <div class="about-image-container">
+                    <img src="images/ismail pic.jpeg" alt="Profile picture" class="about-image" /></div>
+                <div class="about-copy">
+                    <p>With experience across product design and branding, I enjoy shaping simple systems that scale. I believe quality comes from restraint, careful typography, and interfaces that invite calm focus.</p>
+                    <p>Every project begins with a clear problem and ends with an experience that feels intentional, premium, and easy to use. I build digital work that supports purpose, not distraction.</p>
+                </div>
+                <aside class="profile-card">
+                    <h3>Quick facts</h3>
+                    <p>Brand designer based in Lagos working with brands in designing identities and managing social media visuals that stay consistent and engaging.</p>
+                </aside>
+            </div>
+        </section>
+
+        <section id="projects" class="section section-fade">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">Featured work, with a focus on elegant interfaces, product launches, and modern brand experiences.</p>
+
+            <div class="project-grid">
+                <article class="project-card">
+                    <a href="project1.html" class="project-link">
+                        <div class="project-thumb"><img src="images/replacement.jpeg" alt=""></div>
+                        <div class="project-info">
+                            <h3>The Care Compass Initiative</h3>
+                            <p>Full brand identity and social media design for a purpose-driven NGO.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="project-card">
+                    <a href="project2.html" class="project-link">
+                        <div class="project-thumb"><img src="images/asfff.jpeg" alt=""></div>
+                        <div class="project-info">
+                            <h3>African Selling Store Global</h3>
+                            <p>Content design and social media management for a global retail brand.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="project-card">
+                    <a href="project3.html" class="project-link">
+                        <div class="project-thumb"><img src="images/coursevault.PNG" alt=""></div>
+                        <div class="project-info">
+                            <h3>CourseVault</h3>
+                            <p>Brand identity including logo and visual system, plus social media graphics for an edtech platform.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="project-card">
+                    <a href="project4.html" class="project-link">
+                        <div class="project-thumb"><img src="images/comeplay.PNG" alt=""></div>
+                        <div class="project-info">
+                            <h3>Comeplay</h3>
+                            <p>Developed complete brand identity system for a sports-tech platform connecting players and game centers.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="project-card">
+                    <a href="project5.html" class="project-link">
+                        <div class="project-thumb"><img src="images/haverosh.PNG" alt=""></div>
+                        <div class="project-info">
+                            <h3>Haverosh Properties</h3>
+                            <p>Built a full brand identity for a real estate brand focused on modern property solutions.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="project-card">
+                    <a href="project6.html" class="project-link">
+                        <div class="project-thumb"><img src="images/collage 2.jpg" alt=""></div>
+                        <div class="project-info">
+                            <h3>Design Highlights</h3>
+                            <p>A collection of promotional and flyer designs across different brands and campaigns.</p>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-fade">
+            <h2 class="section-title">Reach Out</h2>
+            <p class="section-subtitle">Let’s connect and discuss how we can create a calm, premium digital product together.</p>
+
+            <div class="contact-panel">
+                <p class="contact-copy">Interested in collaborating, freelancing, or just want to say hi? I’m happy to chat about your next project.</p>
+                <div class="contact-links">
+                    <a href="mailto:hello@example.com">Crustdigitals@gmail.com</a>
+                    <p><i class="fab fa-whatsapp"></i> <a href="Http://wa.me/+2348166205318" target="_blank">WhatsApp</a></p>
+                    <p><i class="fab fa-LinkedIn"></i> <a href="https://www.linkedin.com/in/akanni-ismail-141a292b7?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank">LinkedIn</a></p>
+                    <!-- <a href="#">LinkedIn</a> -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">Designed &amp; built with a minimal aesthetic for lasting impact.</footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
